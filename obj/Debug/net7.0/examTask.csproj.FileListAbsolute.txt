@@ -1,0 +1,15 @@
+/Users/burble/Desktop/C#/exam/examTask/bin/Debug/net7.0/examTask
+/Users/burble/Desktop/C#/exam/examTask/bin/Debug/net7.0/examTask.deps.json
+/Users/burble/Desktop/C#/exam/examTask/bin/Debug/net7.0/examTask.runtimeconfig.json
+/Users/burble/Desktop/C#/exam/examTask/bin/Debug/net7.0/examTask.dll
+/Users/burble/Desktop/C#/exam/examTask/bin/Debug/net7.0/examTask.pdb
+/Users/burble/Desktop/C#/exam/examTask/obj/Debug/net7.0/examTask.csproj.AssemblyReference.cache
+/Users/burble/Desktop/C#/exam/examTask/obj/Debug/net7.0/examTask.GeneratedMSBuildEditorConfig.editorconfig
+/Users/burble/Desktop/C#/exam/examTask/obj/Debug/net7.0/examTask.AssemblyInfoInputs.cache
+/Users/burble/Desktop/C#/exam/examTask/obj/Debug/net7.0/examTask.AssemblyInfo.cs
+/Users/burble/Desktop/C#/exam/examTask/obj/Debug/net7.0/examTask.csproj.CoreCompileInputs.cache
+/Users/burble/Desktop/C#/exam/examTask/obj/Debug/net7.0/examTask.dll
+/Users/burble/Desktop/C#/exam/examTask/obj/Debug/net7.0/refint/examTask.dll
+/Users/burble/Desktop/C#/exam/examTask/obj/Debug/net7.0/examTask.pdb
+/Users/burble/Desktop/C#/exam/examTask/obj/Debug/net7.0/examTask.genruntimeconfig.cache
+/Users/burble/Desktop/C#/exam/examTask/obj/Debug/net7.0/ref/examTask.dll
